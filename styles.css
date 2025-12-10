@@ -1,0 +1,46 @@
+/* Floating timer style */
+#bully-timer-overlay {
+  position: fixed;
+  /* Initial position will be set by JS or default to these */
+  top: 10px;
+  right: 10px;
+  background-color: #2b2d31; /* Discord dark theme match */
+  color: #f2f3f5;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #1e1f22;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  font-family: 'gg sans', 'Noto Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  z-index: 9999;
+  user-select: none;
+  display: none; /* Hidden by default until we are in the correct server */
+  align-items: center;
+  gap: 8px;
+  cursor: move; /* Indicates draggable */
+  transition: background-color 0.2s; /* Removed transform transition for smoother dragging */
+}
+
+#bully-timer-overlay.visible {
+  display: flex;
+}
+
+#bully-timer-overlay:hover {
+  background-color: #35373c;
+}
+
+.bully-label {
+  color: #b5bac1;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  pointer-events: none; /* Let clicks pass through to container */
+}
+
+.bully-time {
+  color: #f23f42; /* Red-ish color for emphasis */
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none; /* Let clicks pass through to container */
+}

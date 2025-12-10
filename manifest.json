@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Bully Timer",
+  "version": "2.0",
+  "description": "Tracks the time since the last !bully command using Discord API search.",
+  "permissions": [
+    "storage",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "https://discord.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://discord.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
