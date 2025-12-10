@@ -12,7 +12,7 @@ A Chrome extension that tracks the time since the last `!bully` (e.g., `!fully`,
 ## Features
 
 -   **Automatic Detection:** Watches chat messages for commands matching the pattern `!*ully` (where `*` is any single letter).
--   **Server Specific:** The timer only appears and tracks messages when you are in the Hyperfixed server (ID: `1263604289436385493`).
+-   **Server Specific:** The timer only appears and tracks messages when you are in the Hyperfixed server.
 -   **Persistence:** The timer remembers the last bully time even if you close the browser.
 -   **Visual Timer:** Shows a floating timer in the top-right corner of the Discord window.
 
